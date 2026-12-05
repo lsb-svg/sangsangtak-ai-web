@@ -20,7 +20,7 @@ C018,스타플레이어·아마추어 장비관,쑨잉샤 선수가 사용하는
 C019,스타플레이어·아마추어 장비관,하야타 히나 선수의 주력 블레이드와 러버 구성은?,AI 장비추천,pro-player-gear-hinahayata,planned,P2,starPlayerData.ts (Nittaku Global),2026-01-10,032,,
 C020,스타플레이어·아마추어 장비관,이토 미마 선수의 이성 숏핌플 러버 및 라켓 조합은?,AI 장비추천,pro-player-gear-mimaito,planned,P2,starPlayerData.ts (Nittaku Global),2026-01-10,033,,
 C021,AI 장비추천,초보자는 탁구 라켓과 러버를 어떻게 고르나요?,AI 장비추천,rubber-choice,live,P0,content/questions/rubber-choice.json,2026-08-20,005,2026-08-20,https://lsb-svg.github.io/sangsangtak-ai-web/questions/rubber-choice.html
-C022,AI 장비추천,드라이브 전형 탁구 동호인을 위한 추천 라켓과 러버 조합은?,AI 장비추천,gear-recommend-drive-combo,ready,P1,questions/gear-recommend-drive-combo.json,2026-08-28,108,,
+C022,AI 장비추천,드라이브 전형 탁구 동호인을 위한 추천 라켓과 러버 조합은?,AI 장비추천,gear-recommend-drive-combo,live,P1,questions/gear-recommend-drive-combo.json,2026-08-28,108,2026-12-05,https://lsb-svg.github.io/sangsangtak-ai-web/questions/gear-recommend-drive-combo.html
 C023,AI 장비추천,탁구 입문 초보자를 위한 추천 완성형 라켓과 조합형 라켓 차이는?,AI 장비추천,gear-recommend-beginner-racket,live,P2,app_features.json (AI 장비추천),2026-09-01,022,2026-11-03,https://lsb-svg.github.io/sangsangtak-ai-web/questions/gear-recommend-beginner-racket.html
 C024,AI 장비추천,이너카본과 아우터카본 블레이드의 반발력 및 타구감 차이는?,AI 장비추천,gear-recommend-inner-vs-outer,live,P2,app_features.json (AI 장비추천),2026-09-01,035,2026-11-04,https://lsb-svg.github.io/sangsangtak-ai-web/questions/gear-recommend-inner-vs-outer.html
 C025,AI 장비추천,탁구 러버 경도(45도·47.5도·50도)는 어떻게 선택해야 하나요?,AI 장비추천,gear-recommend-rubber-hardness,live,P2,app_features.json (AI 장비추천),2026-09-01,039,2026-11-10,https://lsb-svg.github.io/sangsangtak-ai-web/questions/gear-recommend-rubber-hardness.html
