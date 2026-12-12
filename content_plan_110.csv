@@ -110,7 +110,7 @@ C108,탁구장·맞춤진단·앱 활용,상상탁구 AI 스타플레이어 장�
 C109,탁구장·맞춤진단·앱 활용,상상탁구 AI 공식 앱을 스마트폰 카메라 QR 코드로 간편 설치하는 방법은?,홈,app-feature-qr-download,ready,P2,config.json (스토어 링크),2026-09-01,131,,
 C110,탁구장·맞춤진단·앱 활용,상상탁구 AI 앱의 맞춤 장비 검색 기능으로 내 예산별 라켓 찾는 법은?,AI 장비추천,app-feature-equipment-search,ready,P2,app_features.json (AI 장비추천),2026-09-01,130,,
 C-VID-08,일반 탁구 및 기술,이준상 선수의 상상탁구TV 쇼츠 영상에서 강조하는 라켓 그립 잡는 법은?,배우기,lesson-racket-grip-leejunsang-shorts,live,P1,상상탁구TV 기초끝판왕 1탄 쇼츠 (2026-08-18),2026-11-27,114,2026-12-11,https://lsb-svg.github.io/sangsangtak-ai-web/questions/lesson-racket-grip-leejunsang-shorts.html
-C-VID-01,일반 탁구 및 기술,유남규 감독이 강조하는 셰이크핸드 포핸드·백핸드 전환 시 그립 악력 조절 요령은?,배우기,lesson-shakehand-finger-pressure-yoonamkyu,ready,P1,상상탁구TV 유남규 감독 쉐이크핸드 그립 원포인트 레슨 (2026-08-18),2026-11-27,115,,
+C-VID-01,일반 탁구 및 기술,유남규 감독이 강조하는 셰이크핸드 포핸드·백핸드 전환 시 그립 악력 조절 요령은?,배우기,lesson-shakehand-finger-pressure-yoonamkyu,live,P1,상상탁구TV 유남규 감독 쉐이크핸드 그립 원포인트 레슨 (2026-08-18),2026-11-27,115,2026-12-12,https://lsb-svg.github.io/sangsangtak-ai-web/questions/lesson-shakehand-finger-pressure-yoonamkyu.html
 C-VID-02,일반 탁구 및 기술,펜홀더 라켓 뒷면 손가락 받침 각도 교정으로 백핸드 각도를 안정시키는 법은?,배우기,lesson-penholder-back-finger-yoonamkyu,ready,P1,상상탁구TV 유남규 감독 펜홀더 3초 교정 쇼츠 (2026-08-18),2026-11-27,116,,
 C-VID-03,일반 탁구 및 기술,커트볼 드라이브 시 공이 자꾸 네트에 걸릴 때 하체 무릎과 골반 쓰는 요령은?,배우기,lesson-cutball-loop-knee-pelvis-yoonamkyu,ready,P1,상상탁구TV 유남규 1분 끝장 레슨 쇼츠 (2026-08-18),2026-11-27,117,,
 C-VID-04,일반 탁구 및 기술,탁구 라켓을 쥘 때 검지손가락 통증이나 굳은살을 줄이는 올바른 파지법은?,배우기,lesson-beginner-grip-index-pain-leejunsang,ready,P1,상상탁구TV 기초끝판왕 1탄 쇼츠 및 앱 배우기 그립 가이드 (2026-08-18),2026-11-27,118,,
