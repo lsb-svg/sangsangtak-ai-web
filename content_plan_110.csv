@@ -44,7 +44,7 @@ C042,배우기·기술 레슨,포핸드 드라이브 시 공을 두텁게 긁어
 C043,배우기·기술 레슨,네트 앞 짧게 떨어지는 상대 서브에 대처하는 리시브 위치는?,배우기,lesson-receive-short-serve,live,P2,app_features.json (배우기),2026-09-01,124,2026-12-22,https://lsb-svg.github.io/sangsangtak-ai-web/questions/lesson-receive-short-serve.html
 C044,배우기·기술 레슨,좌우 왕복 드라이브 연습을 위한 2스텝 기본 풋워크 요령은?,배우기,lesson-footwork-two-step,live,P2,app_features.json (배우기),2026-09-01,125,2026-12-23,https://lsb-svg.github.io/sangsangtak-ai-web/questions/lesson-footwork-two-step.html
 C045,배우기·기술 레슨,네트 위로 높이 뜬 찬스볼을 실수 없이 때리는 스매시 자세는?,배우기,lesson-smash-high-ball,live,P2,app_features.json (배우기),2026-09-01,126,2026-12-24,https://lsb-svg.github.io/sangsangtak-ai-web/questions/lesson-smash-high-ball.html
-C046,배우기·기술 레슨,현대 탁구 필수 리시브 기술 치키타의 회전 원리와 연습 순서는?,배우기,lesson-flick-banana-chiquita,ready,P2,app_features.json (배우기),2026-09-01,127,,
+C046,배우기·기술 레슨,현대 탁구 필수 리시브 기술 치키타의 회전 원리와 연습 순서는?,배우기,lesson-flick-banana-chiquita,live,P2,app_features.json (배우기),2026-09-01,127,2026-12-25,https://lsb-svg.github.io/sangsangtak-ai-web/questions/lesson-flick-banana-chiquita.html
 C047,배우기·기술 레슨,상대방의 강한 회전 드라이브를 라켓 각도로 흡수하는 블록법은?,배우기,lesson-block-power-drive,ready,P2,app_features.json (배우기),2026-09-01,128,,
 C048,전국 탁구대회,전국 탁구대회 일정은 어디에서 확인하나요?,경기일정,tournament-check,live,P0,content/questions/tournament-check.json,2026-08-20,006,2026-08-20,https://lsb-svg.github.io/sangsangtak-ai-web/questions/tournament-check.html
 C049,전국 탁구대회,생활체육 탁구대회 참가 신청 시 확인할 핵심 사항은 무엇인가요?,경기일정,tournament-registration-guide,live,P1,questions/tournament-registration-guide.json,2026-08-25,109,2026-12-06,https://lsb-svg.github.io/sangsangtak-ai-web/questions/tournament-registration-guide.html
